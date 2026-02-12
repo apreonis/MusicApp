@@ -1,0 +1,14 @@
+D:\Лабы\обучение\MusicStoreApp\obj\Release\net8.0\PubTmp\Out\MusicStoreApp.exe
+D:\Лабы\обучение\MusicStoreApp\obj\Release\net8.0\PubTmp\Out\appsettings.json
+D:\Лабы\обучение\MusicStoreApp\obj\Release\net8.0\PubTmp\Out\appsettings.Production.json
+D:\Лабы\обучение\MusicStoreApp\obj\Release\net8.0\PubTmp\Out\Data\Localization\en-US.json
+D:\Лабы\обучение\MusicStoreApp\obj\Release\net8.0\PubTmp\Out\Data\Localization\uk-UA.json
+D:\Лабы\обучение\MusicStoreApp\obj\Release\net8.0\PubTmp\Out\Data\MusicPatterns.json
+D:\Лабы\обучение\MusicStoreApp\obj\Release\net8.0\PubTmp\Out\MusicStoreApp.dll
+D:\Лабы\обучение\MusicStoreApp\obj\Release\net8.0\PubTmp\Out\MusicStoreApp.deps.json
+D:\Лабы\обучение\MusicStoreApp\obj\Release\net8.0\PubTmp\Out\MusicStoreApp.runtimeconfig.json
+D:\Лабы\обучение\MusicStoreApp\obj\Release\net8.0\PubTmp\Out\MusicStoreApp.pdb
+D:\Лабы\обучение\MusicStoreApp\obj\Release\net8.0\PubTmp\Out\Bogus.dll
+D:\Лабы\обучение\MusicStoreApp\obj\Release\net8.0\PubTmp\Out\SixLabors.Fonts.dll
+D:\Лабы\обучение\MusicStoreApp\obj\Release\net8.0\PubTmp\Out\SixLabors.ImageSharp.dll
+D:\Лабы\обучение\MusicStoreApp\obj\Release\net8.0\PubTmp\Out\SixLabors.ImageSharp.Drawing.dll

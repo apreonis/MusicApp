@@ -1,0 +1,12 @@
+{
+  "Locale": "en-US",
+  "FirstNames": [ "James", "John", "Robert", "Michael", "William", "David", "Richard", "Joseph", "Thomas", "Charles", "Emma", "Olivia", "Ava", "Sophia", "Isabella", "Mia", "Charlotte", "Amelia", "Harper", "Evelyn" ],
+  "LastNames": [ "Smith", "Johnson", "Williams", "Brown", "Jones", "Garcia", "Miller", "Davis", "Rodriguez", "Martinez", "Anderson", "Taylor", "Thomas", "Moore", "Jackson", "Martin", "Lee", "Perez", "Thompson", "White" ],
+  "BandPrefixes": [ "The", "Black", "White", "Crimson", "Silver", "Electric", "Midnight", "Neon", "Silent", "Cosmic", "Broken", "Fading", "Rising", "Golden", "Shadow" ],
+  "BandSuffixes": [ "Keys", "Soul", "Machine", "Drive", "Echo", "Wave", "Storm", "Shadows", "Rhythm", "Dreamers", "Sound", "Notes", "Frequency", "Pulse", "Vibration" ],
+  "Adjectives": [ "Midnight", "Electric", "Silent", "Dancing", "Broken", "Fading", "Neon", "Wild", "Secret", "Endless", "Burning", "Lost", "Rising", "Golden", "Shadow" ],
+  "Nouns": [ "Dreams", "Waves", "Fire", "Heart", "Skies", "Echoes", "Storm", "Light", "Roads", "Whispers", "Flames", "Ghosts", "Rhythm", "Soul", "Dawn" ],
+  "AlbumTemplates": [ "{adjective} {noun}", "The {noun}", "{noun} of {noun}", "{band} Live", "{year}" ],
+  "Genres": [ "Synthwave", "Electropop", "Dream Pop", "R&B", "French House", "Darkwave", "Indie Rock", "Blues Rock", "Alternative", "Baroque Pop", "Folk Rock", "Nordic Folk", "Indie Folk", "Art Pop", "Pop Rock" ],
+  "ReviewPhrases": [ "A captivating blend of retro and modern sounds.", "The production is crisp and immersive.", "Hauntingly beautiful melodies.", "An instant classic.", "The rhythm section drives the track forward.", "Vocals are ethereal and powerful.", "A perfect soundtrack for a night drive.", "The bassline is infectious.", "Layers of synths create a lush atmosphere.", "One of their best works to date." ]
+}

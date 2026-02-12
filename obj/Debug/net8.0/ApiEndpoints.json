@@ -1,0 +1,126 @@
+[
+  {
+    "ContainingType": "MusicStoreApp.Controllers.SongsController",
+    "Method": "GetSongs",
+    "RelativePath": "api/Songs",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "seed",
+        "Type": "System.Int64",
+        "IsRequired": false
+      },
+      {
+        "Name": "likes",
+        "Type": "System.Double",
+        "IsRequired": false
+      },
+      {
+        "Name": "locale",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "view",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "offset",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MusicStoreApp.Controllers.SongsController",
+    "Method": "GetAudio",
+    "RelativePath": "api/Songs/audio",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "seed",
+        "Type": "System.Int64",
+        "IsRequired": false
+      },
+      {
+        "Name": "index",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MusicStoreApp.Controllers.SongsController",
+    "Method": "GetCover",
+    "RelativePath": "api/Songs/cover",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "seed",
+        "Type": "System.Int64",
+        "IsRequired": false
+      },
+      {
+        "Name": "index",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "title",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "artist",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MusicStoreApp.Controllers.SongsController",
+    "Method": "Export",
+    "RelativePath": "api/Songs/export",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "seed",
+        "Type": "System.Int64",
+        "IsRequired": false
+      },
+      {
+        "Name": "likes",
+        "Type": "System.Double",
+        "IsRequired": false
+      },
+      {
+        "Name": "locale",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "count",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
